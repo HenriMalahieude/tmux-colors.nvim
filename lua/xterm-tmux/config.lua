@@ -8,8 +8,8 @@ M.defaults = {
 	--If enabled and tmux session detected, affects external themes like lualine
 	tmux_detection = {
 		enabled = true,
-		active_style = "tmux-system", --if detected sets theme to this, otherwise, to .style
 		prefer_active = false, --if enabled = false, use active in external plugins
+		active_style = "tmux-system", --if detected sets theme to this, otherwise, to .style
 	},
 
 	transparent = false, --TODO: test
