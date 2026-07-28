@@ -2,8 +2,24 @@
 
 A colorscheme inspired by TMUX's default theme. Dynamically detects if there is an active TMUX session, and changes the colorscheme accordingly (primarily used for external plugins).
 
-| ![Example 1](.imgs/example1.png) | ![Example 2](.imgs/example2.png) |
-| ![Example 3](.imgs/example3.png) | ![Example 4](.imgs/example4.png) |
+<table width=100%>
+    <tr>
+        <td width=50%>
+            <img content="./imgs/example1.png" />
+        </td>
+        <td width=50%>
+            <img content="./imgs/example2.png" />
+        </td>
+    </tr>
+    <tr>
+        <td width=50%>
+            <img content="./imgs/example3.png" />
+        </td>
+        <td width=50%>
+            <img content="./imgs/example4.png" />
+        </td>
+    </tr>
+</table>
 
 Has only been tested on Neovim v0.12, use other versions at your own risk.
 
@@ -70,7 +86,7 @@ Idk for other package managers...
 </details>
 
 <details>
-    <summary Supported Plugins </summary>
+    <summary> Supported Plugins </summary>
 
 * Lualine
 * Bufferline
