@@ -3,11 +3,18 @@ local M = {}
 M.version = "1.0.0"
 
 M.defaults = {
-	style = "tmux-system",
-	transparent = false, --TODO
+	style = "tmux-system", --default
+
+	--If enabled and tmux session detected, affects external themes like lualine
+	tmux_detection = {
+		enabled = true,
+		active_style = "tmux-system", --if detected sets theme to this, otherwise, to .style
+		prefer_active = false, --if enabled = false, use active in external plugins
+	},
+
+	transparent = false, --TODO: test
 	terminal_colors = false,
 	styles = {
-
 		---NOTE: Will overwrite any setting used in this plugin (such as fg)
 		---@type vim.api.keyset.highlight
 		comments = { italic = false },
@@ -20,7 +27,6 @@ M.defaults = {
 	},
 
 	dim_inactive = false,
-	lualine_bold = false, --TODO
 
 	---@param colors ColorScheme
 	on_colors = function(colors) end,
@@ -28,7 +34,7 @@ M.defaults = {
 	---@param colors ColorScheme
 	on_highlights = function(highlights, colors) end, --TODO
 
-	plugins = {
+	plugins = { --sets which plugins these colors will be enabled for
 		all = true,
 	}
 }

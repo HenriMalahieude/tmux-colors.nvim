@@ -1,7 +1,26 @@
+local utils = require("xterm-tmux.utils")
+
 local M = {}
 
 function M.setup(opts)
 	opts = require("xterm-tmux.config").extend(opts)
+
+	if _G.xterm_tmux == nil then
+		_G.xterm_tmux = {
+			tmux_detect = false, --for external plugins like lualine
+			tmux_prefer_active = false,
+		}
+	end
+
+	_G.xterm_tmux.tmux_prefer_active = opts.tmux_detection.prefer_active
+
+	if opts.tmux_detection.enabled then
+		_G.xterm_tmux.tmux_detect = true
+	end
+
+	if opts.tmux_detection.enabled and utils.tmux_detect() then
+		opts.style = opts.tmux_detection.active_style
+	end
 
 	local colors = require("xterm-tmux.colors").setup(opts)
 	local groups = require("xterm-tmux.groups").setup(colors, opts)

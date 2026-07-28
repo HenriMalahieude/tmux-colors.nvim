@@ -46,22 +46,22 @@ M.fg_search = M.yellow
 
 M.directory = M.purple
 M.comment = M.gray
-M.character = M.green
+M.character = M.olive
 M.constant = M.olive
 M.func = M.green
 M.identifier = M.fg --also variables
 M.keyword = M.lime
-M.operator = M.silver
+M.operator = M.green
 M.preproc = M.maroon
 M.macro = M.red
 M.special = M.fg
 M.statement = M.lime
-M.string = M.green
+M.string = M.olive
 M.type = M.teal
 
 M.git = {
 	add = M.lime,
-	change = M.teal,
+	change = M.blue,
 	delete = M.red,
 	untracked = M.yellow,
 	ignore = M.gray,
@@ -69,9 +69,9 @@ M.git = {
 
 M.diff = {
 	add = M.green,
-	change = M.blue,
-	delete = M.red,
-	text = M.aqua,
+	change = M.navy,
+	delete = M.maroon,
+	text = M.teal,
 }
 
 M.border_highlight = M.lime
@@ -84,17 +84,6 @@ M.todo = M.yellow
 M.warning = M.yellow
 M.info = M.aqua
 M.hint = M.fuchsia
-
-M.rainbow = {
-	M.blue,
-	M.yellow,
-	M.grean,
-	M.aqua,
-	M.fuschia,
-	M.purple,
-	M.red,
-	M.red,
-}
 
 M.terminal = vim.deepcopy(system)
 
