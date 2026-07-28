@@ -5,26 +5,26 @@ A colorscheme inspired by TMUX's default theme. Dynamically detects if there is 
 <table width=100%>
     <tr>
         <td width=50%>
-            <img content="./imgs/example1.png" />
+            <img src="imgs/example1.png" />
         </td>
         <td width=50%>
-            <img content="./imgs/example2.png" />
+            <img src="imgs/example2.png" />
         </td>
     </tr>
     <tr>
         <td width=50%>
-            <img content="./imgs/example3.png" />
+            <img src="imgs/example3.png" />
         </td>
         <td width=50%>
-            <img content="./imgs/example4.png" />
+            <img src="imgs/example4.png" />
         </td>
     </tr>
 </table>
 
 Has only been tested on Neovim v0.12, use other versions at your own risk.
 
-Themes Currently Designed:
-* tmux-system
+## Themes Currently Designed
+1. tmux-system
 
 If you'd like to add some more colorschemes, I am accepting pull requests
 
@@ -55,9 +55,6 @@ lazy.vim:
             keywords = { italic = false },
             functions = { italic = false },
             variables = { italic = false },
-
-            sidebars = "dark",
-            floats = "dark",
         },
 
         dim_inactive = false,
@@ -66,7 +63,7 @@ lazy.vim:
         on_colors = function(colors) end,
 
         ---@param colors ColorScheme
-        on_highlights = function(highlights, colors) end, --TODO
+        on_highlights = function(highlights, colors) end,
 
         plugins = { --sets which plugins these colors will be enabled for
             all = true,
