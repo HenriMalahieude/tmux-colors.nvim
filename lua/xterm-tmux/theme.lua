@@ -30,6 +30,8 @@ function M.setup(opts)
 		vim.cmd("hi clear")
 	end
 
+    require("xterm-tmux.highlights").setup()
+
 	vim.o.termguicolors = true
 	vim.g.colors_name = "xterm-tmux-" .. opts.style
 

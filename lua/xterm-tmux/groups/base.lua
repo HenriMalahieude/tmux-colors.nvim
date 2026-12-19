@@ -79,12 +79,13 @@ function M.get(c, opts)
     Debug                       = { fg = c.info }, --    debugging statements
     Delimiter                   =  "Special", --  character that needs attention
     Error                       = { fg = c.error }, -- (preferred) any erroneous construct
-    Function                    = { fg = c.func, style = opts.styles.functions }, -- function name (also: methods for classes)
+    Function                    = { fg = c.func, style = opts.styles.func}, -- function name (also: methods for classes)
     Identifier                  = { fg = c.identifier, style = opts.styles.variables }, -- (preferred) any variable name
     Italic                      = { italic = true, fg = c.fg }, -- (preferred) any italic text
     Keyword                     = { fg = c.keyword, style = opts.styles.keywords }, --  any other keyword
     Operator                    = { fg = c.operator }, -- "sizeof", "+", "*", etc.
     PreProc                     = { fg = c.preproc }, -- (preferred) generic Preprocessor
+    Macro                       = { fg = c.macro }, -- (preferred) random Macros
     Special                     = { fg = c.special }, -- (preferred) any special symbol
     Statement                   = { fg = c.statement }, -- (preferred) any statement
     String                      = { fg = c.string }, --   a string constant: "this is a string"
