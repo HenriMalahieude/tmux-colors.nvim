@@ -2,12 +2,12 @@
 local M = {}
 
 M.styles = {
-	["tmux_system"] = require("xterm-tmux.colors.tmux_system"),
+	["tmux_system"] = require("tmux-colors.colors.tmux_system"),
 	--NOTE: Room for more
 }
 
 function M.setup(opts)
-	opts = require("xterm-tmux.config").extend(opts)
+	opts = require("tmux-colors.config").extend(opts)
 
 	local palette = M.styles[opts.style:gsub("%-", "_")]
 

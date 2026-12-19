@@ -1,9 +1,9 @@
-local utils = require("xterm-tmux.utils")
+local utils = require("tmux-colors.utils")
 
 local M = {}
 
 function M.setup(opts)
-	opts = require("xterm-tmux.config").extend(opts)
+	opts = require("tmux-colors.config").extend(opts)
 
 	if _G.xterm_tmux == nil then
 		_G.xterm_tmux = {
@@ -22,18 +22,18 @@ function M.setup(opts)
 		opts.style = opts.tmux_detection.active_style
 	end
 
-	local colors = require("xterm-tmux.colors").setup(opts)
-	local groups = require("xterm-tmux.groups").setup(colors, opts)
+	local colors = require("tmux-colors.colors").setup(opts)
+	local groups = require("tmux-colors.groups").setup(colors, opts)
 
 	--In case not default
 	if vim.g.colors_name then
 		vim.cmd("hi clear")
 	end
 
-    require("xterm-tmux.highlights").setup()
+    require("tmux-colors.highlights").setup()
 
 	vim.o.termguicolors = true
-	vim.g.colors_name = "xterm-tmux-" .. opts.style
+	vim.g.colors_name = "tmux-colors-" .. opts.style
 
 	for group, hl in pairs(groups) do
 		hl = type(hl) == "string" and { link = hl } or hl

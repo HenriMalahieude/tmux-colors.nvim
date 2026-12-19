@@ -1,4 +1,4 @@
-local system = require("xterm-tmux.colors.xterm_system")
+local system = require("tmux-colors.colors.xterm_system")
 
 local M = {}
 

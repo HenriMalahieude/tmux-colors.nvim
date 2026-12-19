@@ -1,5 +1,5 @@
-local utils = require("xterm-tmux.utils");
-local colorscheme = require("xterm-tmux.colors");
+local utils = require("tmux-colors.utils");
+local colorscheme = require("tmux-colors.colors");
 
 function generate()
 	local colors, opts = colorscheme.setup({style = "tmux-system"})

@@ -1,4 +1,4 @@
-local config = require("xterm-tmux.config")
+local config = require("tmux-colors.config")
 
 local M = {}
 M.styles = {}
@@ -7,7 +7,7 @@ function M.load(opts)
 	opts = config.extend(opts)
 
 	M.styles["tmux-system"] = opts.style
-	return require("xterm-tmux.theme").setup(opts)
+	return require("tmux-colors.theme").setup(opts)
 end
 
 M.setup = config.setup

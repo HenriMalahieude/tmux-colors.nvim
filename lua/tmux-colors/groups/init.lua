@@ -1,9 +1,9 @@
-local config = require("xterm-tmux.config")
+local config = require("tmux-colors.config")
 
 local M = {}
 
 local function get_file(name)
-	return require("xterm-tmux.groups." .. name)
+	return require("tmux-colors.groups." .. name)
 end
 
 M.addons = {

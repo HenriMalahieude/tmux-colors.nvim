@@ -1,1 +1,1 @@
-require("xterm-tmux").load({ style = "tmux-system" })
+require("tmux-colors").load({ style = "tmux-system" })

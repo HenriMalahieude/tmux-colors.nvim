@@ -21,7 +21,7 @@ A colorscheme inspired by TMUX's default theme. Dynamically detects if there is 
     </tr>
 </table>
 
-Has only been tested on Neovim v0.12, use other versions at your own risk.
+Has only been tested on Neovim v0.12-v0.13, use other versions at your own risk.
 
 ## Themes Currently Designed
 1. tmux-system
@@ -34,7 +34,7 @@ If you'd like to add some more colorschemes, I am accepting pull requests
 lazy.vim:
 ```lua
 {
-    "HenriMalahieude/xterm-tmux.nvim",
+    "HenriMalahieude/tmux-colors.nvim",
     lazy = true,
     priority = 1000,
     opts = { --if not specified or empty, these are the defaults
@@ -71,7 +71,7 @@ lazy.vim:
 
     },
     config = function(_, opts)
-        --require("xterm-tmux").setup(opts) --NOTE: only needed if you have a non-default opts
+        --require("tmux-colors").setup(opts) --NOTE: only needed if you have a non-default opts
 
         vim.cmd [[colorscheme tmux-system]]
     end,
